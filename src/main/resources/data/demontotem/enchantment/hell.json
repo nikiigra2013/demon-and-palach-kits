@@ -1,0 +1,11 @@
+{
+  "description": { "translate": "enchantment.demontotem.hell" },
+  "supported_items": "#demontotem:enchantable/hell",
+  "primary_items": "#demontotem:enchantable/hell",
+  "weight": 1,
+  "max_level": 5,
+  "min_cost": { "base": 25, "per_level_above_first": 8 },
+  "max_cost": { "base": 75, "per_level_above_first": 8 },
+  "anvil_cost": 8,
+  "slots": ["mainhand"]
+}

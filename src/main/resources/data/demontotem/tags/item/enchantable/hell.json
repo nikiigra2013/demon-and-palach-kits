@@ -1,0 +1,8 @@
+{
+  "values": [
+    "minecraft:mace",
+    { "id": "#minecraft:enchantable/sword", "required": false },
+    { "id": "#minecraft:enchantable/mace", "required": false },
+    { "id": "#minecraft:swords", "required": false }
+  ]
+}

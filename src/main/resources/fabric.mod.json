@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "demontotem",
+  "version": "1.0.0",
+  "name": "Demon Totem",
+  "description": "Тотем демона и Зачарование ада.",
+  "authors": ["Author"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.demontotem.DemonTotemMod",
+      "com.example.demontotem.HellEnchant"
+    ],
+    "client": [
+      "com.example.demontotem.DemonTotemClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
